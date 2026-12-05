@@ -40,3 +40,4 @@ To analyze supply chain operations and present meaningful business insights thro
 Data Analytics | Excel | Supply Chain Analytics
 
 **Created as part of my Data Analytics learning journey.**
+## Dashboard Preview
